@@ -1,0 +1,114 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #1a1a1a, #000000);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+/* Container */
+.container {
+    width: 520px;
+    padding: 30px;
+    border-radius: 15px;
+    background: rgba(15, 15, 15, 0.9);
+    box-shadow: 0 0 25px #00ffff33;
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #00ffff;
+    text-shadow:
+        0 0 5px #00ffff,
+        0 0 15px #00ffff,
+        0 0 30px #00ffff;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 110px;
+    background: #111;
+    border: 2px solid #00ffff;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 16px;
+    color: #00ffff;
+    resize: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+textarea:focus {
+    box-shadow: 0 0 15px #00ffff;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 15px;
+}
+
+button {
+    margin: 6px;
+    padding: 8px 14px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 2px solid #00ffff;
+    background: transparent;
+    color: #00ffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #00ffff;
+    color: black;
+    box-shadow:
+        0 0 10px #00ffff,
+        0 0 25px #00ffff;
+    transform: scale(1.05);
+}
+
+/* Output Section */
+h2 {
+    margin-top: 20px;
+    font-size: 18px;
+    color: #ffffffaa;
+}
+
+#outputText {
+    margin-top: 10px;
+    min-height: 50px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #00ffff;
+    background: #111;
+    color: #00ffff;
+    font-size: 16px;
+    text-shadow: 0 0 8px #00ffff;
+    word-wrap: break-word;
+}
+
+/* Subtle glow animation */
+@keyframes pulseGlow {
+    0% { box-shadow: 0 0 5px #00ffff55; }
+    50% { box-shadow: 0 0 20px #00ffffaa; }
+    100% { box-shadow: 0 0 5px #00ffff55; }
+}
+
+.container {
+    animation: pulseGlow 3s infinite ease-in-out;
+}
