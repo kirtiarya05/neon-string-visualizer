@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Neon String Visualizer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Neon String Visualizer</h1>
+
+        <textarea 
+            id="inputText" 
+            placeholder="Enter your text here..."
+        ></textarea>
+
+        <div class="buttons">
+            <button onclick="toUpper()">Uppercase</button>
+            <button onclick="toLower()">Lowercase</button>
+            <button onclick="reverseText()">Reverse</button>
+            <button onclick="removeSpaces()">Remove Spaces</button>
+            <button onclick="charCount()">Character Count</button>
+            <button onclick="copyText()">Copy</button>
+            <button onclick="clearText()">Clear</button>
+            <button onclick="wordCount()">Word Count</button>
+            <button onclick="checkPalindrome()">Palindrome</button>
+            <button onclick="removeDuplicates()">Remove Duplicates</button>
+            <button onclick="capitalizeWords()">Capitalize Words</button>
+            <button onclick="longestWord()">Longest Word</button>
+        </div>
+
+        <h2>Output:</h2>
+        <div id="outputText"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
